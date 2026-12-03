@@ -1,4 +1,3 @@
-<img width="1882" height="1047" alt="exp6" src="https://github.com/user-attachments/assets/e940eebd-6172-4fc0-9c3f-751736693bf3" />
 # EXP-6--Shift-Register
 # Design and Verification of a 4-bit Serial-In Parallel-Out (SIPO) Shift Register
 ## Aim
